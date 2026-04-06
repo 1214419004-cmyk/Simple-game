@@ -2,14 +2,16 @@ console.log("Script Started");
 
 function start() {
     console.log("clcik");
-    createCircle();
+    setTimeout(createCircle, 500, 1);
+    setTimeout(createCircle, 1000, 2);
+    setTimeout(createCircle, 1500, 3);
 }
 
-function createCircle() {
+function createCircle(num) {
 
     let circle = document.createElement("div");
 
-    circle.innerText = "1";
+    circle.innerText = num;
     circle.style.backgroundColor = "Black";
     circle.style.color = "White";
     circle.style.border = "5px solid gray";
@@ -25,6 +27,9 @@ function createCircle() {
 
 
     document.body.appendChild(circle);
+
+    // make it click
+    circle.addEventListener("click", checkForRemove);
 }
 
 function getRandomX() {
@@ -33,6 +38,11 @@ function getRandomX() {
 }
 
 function getRandomY() {
-    let randY = Math.random() * (window.innerWidth - 100);
+    let randY = Math.random() * (window.innerHeight - 100);
     return randY;
+}
+
+function checkForRemove(event){
+     let circle = event.target;
+    console.log(circle.innerText);
 }
