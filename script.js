@@ -1,10 +1,29 @@
 console.log("Script Started");
 
+//var to track current number
+let currentNum = 1;
+let level = 1;
+
 function start() {
-    console.log("clcik");
+    startLevel1();
+}
+
+function startLevel1(){
+    level = 1;
+    currentNum =1;
     setTimeout(createCircle, 500, 1);
     setTimeout(createCircle, 1000, 2);
     setTimeout(createCircle, 1500, 3);
+}
+
+function startLevel2(){
+    level = 2;
+    currentNum =1;
+    setTimeout(createCircle, 500, 1);
+    setTimeout(createCircle, 1000, 2);
+    setTimeout(createCircle, 1500, 3);
+    setTimeout(createCircle, 2000, 4);
+    setTimeout(createCircle, 2500, 5);
 }
 
 function createCircle(num) {
@@ -45,4 +64,14 @@ function getRandomY() {
 function checkForRemove(event){
      let circle = event.target;
     console.log(circle.innerText);
+    if (circle.innerText == currentNum){
+        circle.remove();
+        currentNum++;
+        if (currentNum == 4 && level == 1) {
+            startLevel2();
+        }
+        else if ( currentNum == 6 && level == 2){
+            startLevel3();
+        }
+    }
 }
