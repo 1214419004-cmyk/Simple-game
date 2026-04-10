@@ -11,28 +11,55 @@ function start() {
 function startLevel1(){
     level = 1;
     currentNum =1;
-    setTimeout(createCircle, 500, 1);
-    setTimeout(createCircle, 1000, 2);
-    setTimeout(createCircle, 1500, 3);
+    setTimeout(createCircle, 150, 1);
+    setTimeout(createCircle, 400, 2);
+    setTimeout(createCircle, 650, 3);
 }
 
 function startLevel2(){
     level = 2;
     currentNum =1;
-    setTimeout(createCircle, 500, 1);
-    setTimeout(createCircle, 1000, 2);
-    setTimeout(createCircle, 1500, 3);
-    setTimeout(createCircle, 2000, 4);
-    setTimeout(createCircle, 2500, 5);
+    setTimeout(createCircle, 150, 1);
+    setTimeout(createCircle, 400, 2);
+    setTimeout(createCircle, 650, 3);
+    setTimeout(createCircle, 900, 4);
+    setTimeout(createCircle, 1150, 5);
+}
+
+function startLevel3(){
+    level = 3;
+    currentNum = 1;
+    setTimeout(createCircle, 0, 1);
+    setTimeout(createCircle, 500, 2);
+    setTimeout(createCircle, 1000, 3);
+    setTimeout(createCircle, 1500, 4);
+    setTimeout(createCircle, 2000, 5);
+    setTimeout(createCircle, 2500, 6);
+    setTimeout(createCircle, 3000, 7);
+    setTimeout(createCircle, 3500, 8);
+    setTimeout(createCircle, 4000, 9);
+    setTimeout(createCircle, 4500, 10);
+    setTimeout(createCircle, 5000, 11);
+    setTimeout(createCircle, 5500, 12);
+    setTimeout(createCircle, 6000, 13);
+    setTimeout(createCircle, 6500, 14);
+    setTimeout(createCircle, 7000, 15);
+    setTimeout(createCircle, 7500, 16);
+    setTimeout(createCircle, 8000, 17);
+    setTimeout(createCircle, 8500, 18);
+    setTimeout(createCircle, 9000, 19);
+    setTimeout(createCircle, 9500, 20);
 }
 
 function createCircle(num) {
 
     let circle = document.createElement("div");
 
+    circle.style.cursor = "pointer";
+    circle.style.userSelect = "None";
     circle.innerText = num;
     circle.style.backgroundColor = "Black";
-    circle.style.color = "White";
+    circle.style.color = "Black";
     circle.style.border = "5px solid gray";
     circle.style.height = "80px";
     circle.style.width = "80px";
